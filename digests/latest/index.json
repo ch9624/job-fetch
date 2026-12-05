@@ -1,9 +1,7 @@
 {
- "date": "2026-12-04",
- "count": 8,
- "parts": 1,
- "files": [
-  "part-01.json"
- ],
- "source_health": "greenhouse: 22/38 boards, lever: 1/11 boards, ashby: 8/10 boards, smartrecruiters: 5/5 boards, workday: 0/7 boards, mycareersfuture: 92 postings"
+ "date": "2026-12-05",
+ "count": 0,
+ "parts": 0,
+ "files": [],
+ "source_health": "greenhouse: 22/38 boards, lever: 1/11 boards, ashby: 8/10 boards, smartrecruiters: 5/5 boards, workday: 0/7 boards, mycareersfuture: 87 postings"
 }
